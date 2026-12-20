@@ -1,2 +1,191 @@
-# Quantum-ML-Classifier
-A hybrid quantum-classical machine learning project comparing QSVC, VQC and classical SVM classifiers using Qiskit and scikit-learn.
+
+# Quantum Machine Learning Classifier
+
+A hybrid quantum-classical machine learning project
+implementing and benchmarking Quantum Support Vector
+Classifiers, Variational Quantum Classifiers and
+Projected Quantum Kernels against classical SVMs.
+
+## Project Objectives
+
+- Encode classical datasets into quantum states.
+- Implement fidelity-based quantum kernels.
+- Develop variational quantum classifiers.
+- Evaluate projected quantum kernels.
+- Compare classical and quantum classifiers.
+- Analyze quantum noise and noise mitigation.
+
+## Technology Stack
+
+- Python
+- Qiskit
+- Qiskit Machine Learning
+- Qiskit Aer
+- Scikit-learn
+- NumPy
+- Pandas
+- Matplotlib
+- Google Colab
+
+## Datasets
+
+| Dataset | Samples | Features Used | Qubits |
+|---|---:|---:|---:|
+| Make Moons | 120 | 2 | 2 |
+| Make Circles | 120 | 2 | 2 |
+| Wine (binary subset) | 130 | 4 PCA features | 4 |
+
+All datasets use a stratified 75/25 train-test split.
+
+## Methodology
+
+1. Dataset preprocessing and feature scaling.
+2. Classical SVM baseline training.
+3. Quantum encoding using ZZ feature maps.
+4. Fidelity quantum kernel construction.
+5. QSVC classification.
+6. VQC training using Real Amplitudes and COBYLA.
+7. Projected quantum kernel classification.
+8. Quantum noise simulation.
+9. Diagonal normalization.
+10. Final performance benchmarking.
+
+## Final Accuracy Benchmark
+
+| Model | Make Moons (%) | Make Circles (%) | Wine (%) |
+| --- | --- | --- | --- |
+| Linear SVM | 93.3333 | 53.3333 | 93.9394 |
+| RBF SVM | 100.0 | 100.0 | 96.9697 |
+| QSVC | 76.6667 | 80.0 | 84.8485 |
+| VQC | 66.6667 | 80.0 | 60.6061 |
+| PQK-SVM | N/A | N/A | 72.7273 |
+
+N/A indicates an experiment that was not performed.
+
+![Accuracy Benchmark](visualizations/final_accuracy_benchmark.png)
+
+## Classical vs Quantum Performance
+
+| Dataset | Best Classical Accuracy (%) | Best Quantum Accuracy (%) | Quantum - Classical (pp) |
+| --- | --- | --- | --- |
+| Make Moons | 100.0 | 76.6667 | -23.3333 |
+| Make Circles | 100.0 | 80.0 | -20.0 |
+| Wine | 96.9697 | 84.8485 | -12.1212 |
+
+![Classical vs Quantum](visualizations/final_classical_vs_quantum.png)
+
+## Projected Quantum Kernels
+
+Local Pauli X, Y and Z expectation values are extracted
+from each qubit. A classical RBF kernel is applied to
+these projected quantum features.
+
+| Model | Accuracy (%) |
+| --- | --- |
+| Linear SVM | 93.9394 |
+| RBF SVM | 96.9697 |
+| QSVC | 84.8485 |
+| VQC | 60.6061 |
+| PQK-SVM | 72.7273 |
+
+## Quantum Noise Simulation
+
+- CX depolarizing parameter: 0.015
+- Readout error: 0.03
+- Shots: 2048
+- Backend: Qiskit AerSimulator
+
+## Noise Mitigation
+
+Diagonal normalization is used to rescale the
+noisy quantum kernel.
+
+| Model | Accuracy (%) |
+| --- | --- |
+| Ideal QSVC | 76.6667 |
+| Noisy QSVC | 76.6667 |
+| Mitigated QSVC | 76.6667 |
+
+![Noise Mitigation](visualizations/final_noise_mitigation.png)
+
+## Kernel Error Analysis
+
+| Kernel | MAE | RMSE | Relative Error |
+| --- | --- | --- | --- |
+| Noisy | 0.0364 | 0.0474 | 0.1147 |
+| Normalized | 0.035 | 0.0387 | 0.0936 |
+
+## Key Findings
+
+- Make Moons: RBF SVM achieved the highest accuracy of 100.00%.
+- Make Circles: RBF SVM achieved the highest accuracy of 100.00%.
+- Wine: RBF SVM achieved the highest accuracy of 96.97%.
+- RBF SVM achieved an average accuracy of 98.99% across all three datasets.
+- Projected quantum kernel accuracy: 72.73%. Difference from fidelity QSVC: -12.12 percentage points.
+- Ideal accuracy: 76.67%. Noisy accuracy: 76.67%. Mitigated accuracy: 76.67%. Mitigation changed accuracy by +0.00 percentage points.
+
+## Limitations
+
+- Experiments use quantum simulators rather than real quantum hardware.
+- The datasets and test sets are relatively small.
+- Quantum kernel evaluation scales quadratically with training sample count.
+- VQC optimization may converge to suboptimal solutions.
+- Quantum noise can distort kernel similarity measurements.
+- Diagonal normalization does not guarantee positive semidefiniteness.
+- Results are based on a single train-test split.
+- Timing measurements do not establish quantum computational speedup.
+- Projected quantum kernels were evaluated only on the Wine dataset.
+
+## Future Scope
+
+- Deploy quantum classifiers on real quantum hardware.
+- Evaluate larger and more complex datasets.
+- Perform repeated experiments and cross-validation.
+- Explore quantum feature map optimization.
+- Investigate alternative VQC ansatz architectures.
+- Implement quantum kernel training.
+- Explore additional quantum error mitigation techniques.
+- Develop an interactive classification dashboard.
+
+## Installation
+
+Install the required Python libraries using:
+
+    pip install -r requirements.txt
+
+## Running the Project
+
+Open Quantum_ml_classifier.ipynb in Google Colab.
+
+Run the implementation cells in phase order.
+Google Drive recovery cells require checkpoints
+generated by earlier implementation cells.
+
+## Repository Structure
+
+- Quantum_ml_classifier.ipynb: Main implementation
+- requirements.txt: Python dependencies
+- python_version.txt: Python environment information
+- results/: Experimental benchmark tables
+- visualizations/: Generated figures
+- documentation/: Project summary
+
+## References
+
+- Quantum Computing Projects Handbook, Project 20
+- https://github.com/qiskit-community/qiskit-machine-learning
+- https://github.com/Qiskit/qiskit-aer
+- https://quantum.cloud.ibm.com/learning
+- https://scikit-learn.org/
+
+## Conclusion
+
+This project demonstrates the implementation and
+experimental evaluation of hybrid quantum-classical
+machine learning techniques.
+
+The results illustrate their performance, limitations
+and sensitivity to quantum noise.
+
+The experiments do not establish quantum computational
+advantage over classical machine learning.
