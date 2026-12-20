@@ -1,0 +1,65 @@
+                              
+QUANTUM MACHINE LEARNING CLASSIFIER
+
+Project 20 - VQC and Quantum Kernel SVM  
+
+PROJECT OBJECTIVE
+
+Develop and benchmark hybrid quantum-classical
+machine learning classifiers against classical
+machine learning models.
+
+DATASETS
+
+1. Make Moons - 120 samples
+2. Make Circles - 120 samples
+3. Wine - 130 binary-class samples
+
+IMPLEMENTED MODELS
+
+1. Linear Support Vector Machine
+2. RBF Support Vector Machine
+3. Quantum Support Vector Classifier
+4. Variational Quantum Classifier
+5. Projected Quantum Kernel SVM
+
+QUANTUM TECHNIQUES
+
+ZZ Feature Map
+Real Amplitudes Ansatz
+Compute-Uncompute Fidelity
+Local Pauli Expectations
+Quantum Noise Simulation
+Diagonal Normalization
+
+EXPERIMENTAL FINDINGS
+
+Make Moons: RBF SVM achieved the highest accuracy of 100.00%.
+Make Circles: RBF SVM achieved the highest accuracy of 100.00%.
+Wine: RBF SVM achieved the highest accuracy of 96.97%.
+RBF SVM achieved an average accuracy of 98.99% across all three datasets.
+Projected quantum kernel accuracy: 72.73%. Difference from fidelity QSVC: -12.12 percentage points.
+Ideal accuracy: 76.67%. Noisy accuracy: 76.67%. Mitigated accuracy: 76.67%. Mitigation changed accuracy by +0.00 percentage points.
+
+LIMITATIONS
+
+Experiments use quantum simulators rather than real quantum hardware.
+The datasets and test sets are relatively small.
+Quantum kernel evaluation scales quadratically with training sample count.
+VQC optimization may converge to suboptimal solutions.
+Quantum noise can distort kernel similarity measurements.
+Diagonal normalization does not guarantee positive semidefiniteness.
+Results are based on a single train-test split.
+Timing measurements do not establish quantum computational speedup.
+Projected quantum kernels were evaluated only on the Wine dataset.
+
+FUTURE SCOPE
+
+Deploy quantum classifiers on real quantum hardware.
+Evaluate larger and more complex datasets.
+Perform repeated experiments and cross-validation.
+Explore quantum feature map optimization.
+Investigate alternative VQC ansatz architectures.
+Implement quantum kernel training.
+Explore additional quantum error mitigation techniques.
+Develop an interactive classification dashboard.
