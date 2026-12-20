@@ -1,0 +1,4 @@
+Dataset,Best Model,Accuracy (%)
+Make Moons,RBF SVM,100.0
+Make Circles,RBF SVM,100.0
+Wine,RBF SVM,96.96969696969695

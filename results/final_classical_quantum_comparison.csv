@@ -1,0 +1,4 @@
+Dataset,Best Classical Accuracy (%),Best Quantum Accuracy (%),Quantum - Classical (pp)
+Make Moons,100.0,76.66666666666667,-23.33333333333333
+Make Circles,100.0,80.0,-20.0
+Wine,96.96969696969695,84.84848484848484,-12.12121212121211

@@ -1,0 +1,5 @@
+Model,Accuracy (%)
+Linear SVM,53.333333333333336
+RBF SVM,100.0
+QSVC,80.0
+VQC,80.0

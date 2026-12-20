@@ -1,0 +1,3 @@
+Model,Accuracy (%)
+Original QSVC,80.0
+Statevector QSVC,80.0

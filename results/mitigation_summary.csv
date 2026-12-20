@@ -1,0 +1,14 @@
+Metric,Value
+Ideal Accuracy (%),76.66666666666667
+Noisy Accuracy (%),76.66666666666667
+Mitigated Accuracy (%),76.66666666666667
+Accuracy Improvement (Percentage Points),0.0
+Remaining Accuracy Gap,0.0
+Noisy Mean Diagonal,0.862939453125
+Normalized Mean Diagonal,1.0
+Noisy Kernel RMSE,0.04743735967547436
+Normalized Kernel RMSE,0.038697794214550246
+Training Normalization Time (s),0.0011112500001217995
+Testing Normalization Time (s),0.00043336899989299127
+Mitigated SVM Training Time (s),0.04272081300041464
+Mitigated SVM Inference Time (s),0.0018923979996543494

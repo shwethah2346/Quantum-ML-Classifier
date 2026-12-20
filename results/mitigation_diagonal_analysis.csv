@@ -1,0 +1,4 @@
+Kernel,Mean Diagonal,Minimum Diagonal,Maximum Diagonal
+Ideal,1.0,1.0,1.0
+Noisy,0.862939453125,0.837890625,0.88134765625
+Normalized,1.0,1.0,1.0

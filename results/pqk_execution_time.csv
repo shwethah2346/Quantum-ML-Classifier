@@ -1,0 +1,9 @@
+Operation,Time (s)
+Training Feature Projection,1.0799005310000211
+Training Kernel Computation,0.007009322998783318
+SVM Training,0.020216276001519873
+Total Training Pipeline,1.1071261300003243
+Testing Feature Projection,0.3854901350005093
+Testing Kernel Computation,0.007303022999622044
+SVM Prediction,0.0038278259999060538
+Total Testing Pipeline,0.3966209840000374

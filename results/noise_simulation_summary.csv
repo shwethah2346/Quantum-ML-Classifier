@@ -1,0 +1,16 @@
+Metric,Value
+CX Depolarizing Parameter,0.015
+Readout Error Rate,0.03
+Shots,2048.0
+Ideal Mean Diagonal,1.0
+Noisy Mean Diagonal,0.862939453125
+Kernel MAE,0.03638001549046579
+Kernel RMSE,0.04743735967547436
+Relative Kernel Error,0.11469523421580395
+Ideal Accuracy (%),76.66666666666667
+Noisy Accuracy (%),76.66666666666667
+Accuracy Drop (Percentage Points),0.0
+Training Kernel Time (s),35.00960234100057
+Testing Kernel Time (s),18.409325081000134
+SVM Training Time (s),0.007337433000429883
+SVM Prediction Time (s),0.003617763999500312
